@@ -9,7 +9,7 @@ So there are two different ways to send log messages into console with miniquad:
 
 Use `debug!`, `warn!`, `trace!`, `info!` macroses from `log-rs` just like with any other library. The only issue - special logging frontend for wasm will be needed. Fortunately, there is one: `sapp-console-log`.
 
-To setup `log-rs` for miniquad dependencies in Cargo.toml are needed:
+dependencies to Cargo.toml:
 ```toml
 [dependencies]
 log = "0.4"
@@ -19,7 +19,7 @@ sapp-console-log = "0.1"
 env_logger = "0.7" # any other log-rs frontend will work fine as well
 ```
 
-And initialization in main.rs:
+initialization in main.rs:
 ```rust
 fn main() {
     #[cfg(target_arch = "wasm32")]
