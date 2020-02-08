@@ -1,8 +1,9 @@
 # Cross-platform logs with miniquad
 
-Miniquad attempts to abstract target platforms graphics api in same for each platform API.
-Console API necessary for logs is some kind of platform API and its on miniquads responsibility to abstract it away, but on the other hand, using `log-rs` backends is the most common way to do logging. 
-So there are two different ways:
+Miniquad is cross-platform layer between rust code and target platforms rendering API. 
+Console API necessary for logs are some kind of output API and its on miniquads responsibility to abstract it away. On the other hand, using `log-rs` with different frontends are the most common way to do logging in rust cosystem. 
+
+So there are two different ways to send log messages into console with miniquad:
 
 ## 1. With log-rs
 
