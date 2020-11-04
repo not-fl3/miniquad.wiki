@@ -15,7 +15,7 @@ dependencies to Cargo.toml:
 log = "0.4"
 [target.wasm32-unknown-unknown.dependencies]
 sapp-console-log = "0.1"
-[target.'cfg(not(target_arch = wasm32)'.dependencies]
+[target.'cfg(not(target_arch = "wasm32")'.dependencies]
 env_logger = "0.7" # any other log-rs frontend will work fine as well
 ```
 
