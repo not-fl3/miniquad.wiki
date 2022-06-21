@@ -78,9 +78,9 @@ impl EventHandler for Stage {
 }
 
 fn main() {
-    miniquad::start(conf::Conf::default(), |ctx| {      
-      UserData::owning(Stage, ctx))
-    }};
+    miniquad::start(conf::Conf::default(), |mut ctx| {      
+      Box::new(Stage))
+    });
 }
 ```
 
