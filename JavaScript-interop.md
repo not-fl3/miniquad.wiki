@@ -2,8 +2,7 @@
 
 A short intro into the current state of wasm:
 
-`cargo build --target wasm32-unknown-unknown`
-will produce `.wasm` file. Wasm is a way to script a web pages in a very special way.
+`cargo build --target wasm32-unknown-unknown`will produce `.wasm` file. 
 
 One .wasm file is one "module". The module is very similar to `.o` or `.dll` files on native platforms - its a dynamically loadable library with some functions.
 
