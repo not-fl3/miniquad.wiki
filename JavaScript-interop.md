@@ -7,7 +7,7 @@ will produce `.wasm` file. Wasm is a way to script a web pages in a very special
 
 One .wasm file is one "module". The module is very similar to `.o` or `.dll` files on native platforms - its a dynamically loadable library with some functions.
 
-(what actually is inside wasm file)[https://developer.mozilla.org/en-US/docs/WebAssembly/Understanding_the_text_format]
+What actually is inside wasm file: [https://developer.mozilla.org/en-US/docs/WebAssembly/Understanding_the_text_format](https://developer.mozilla.org/en-US/docs/WebAssembly/Understanding_the_text_format)
 
 Each wasm module has two lists: import functions and export functions. 
 Export functions: functions exported from wasm that can be called later from JS. 
