@@ -8,9 +8,9 @@ One .wasm file is one "module". The module is very similar to `.o` or `.dll` fil
 
 What actually is inside wasm file: [https://developer.mozilla.org/en-US/docs/WebAssembly/Understanding_the_text_format](https://developer.mozilla.org/en-US/docs/WebAssembly/Understanding_the_text_format)
 
-Each wasm module has two lists: import functions and export functions. 
-Export functions: functions exported from wasm that can be called later from JS. 
-Import functions: JS functions that can be called from any WASM function.
+Each wasm module has two lists: import functions and export functions.  
+Export functions: functions exported from wasm that can be called later from JS.  
+Import functions: JS functions that can be called from any WASM function.  
 
 "wasm" can't be included in the web page with <script> tag. "wasm" can be loaded with some special JS code. 
 
