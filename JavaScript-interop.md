@@ -1,3 +1,8 @@
+```diff
+- Miniquad wiki on github is deprecated!
+- this article moved to: https://macroquad.rs/articles/wasm/
+```
+
 # Intro
 
 A short intro into the current state of wasm:
