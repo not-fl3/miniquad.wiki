@@ -1,3 +1,8 @@
+```diff
+- Miniquad wiki on github is deprecated!
+- this article moved to: https://macroquad.rs/articles/logs/
+```
+
 # Cross-platform logs with miniquad
 
 Miniquad is cross-platform layer between rust code and target platforms rendering API. 
